@@ -1,0 +1,20 @@
+{
+  "name": "flag-snatcher",
+  "version": "1.0.0",
+  "description": "CTF Render PURGE Bypass",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ctf",
+    "render",
+    "express",
+    "purge"
+  ],
+  "author": "ezewha",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
